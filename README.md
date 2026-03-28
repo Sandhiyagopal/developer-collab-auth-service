@@ -1,2 +1,2 @@
 # developer-collab-auth-service
-authentication service for developer collabration system
+authentication service for developer collaboration system
